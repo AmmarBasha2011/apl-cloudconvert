@@ -1,0 +1,20 @@
+{
+  "name": "cloudconvert",
+  "package": "cloudconvert",
+  "version": "1.0.0",
+  "title": "مكتبة cloudconvert — مكتبة cloudconvert للغة APL للغة APL",
+  "description": "مكتبة cloudconvert للغة APL. كلمات عربية للغة APL تلف حزمة cloudconvert.",
+  "entry": "cloudconvert_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cloudconvert"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cloudconvert"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cloudconvert"
+}
