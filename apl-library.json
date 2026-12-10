@@ -3,7 +3,7 @@
  "package": "cloudconvert",
  "version": "1.0.0",
  "title": "مكتبة cloudconvert للغة APL",
- "description": "مكتبة cloudconvert للغة APL. كلمات عربية للغة APL تلف حزمة cloudconvert.",
+ "description": "تحويل الملفات عبر CloudConvert بأسماء عربية: إنشاء المهام وإعادة المحاولة.",
  "entry": "cloudconvert_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
