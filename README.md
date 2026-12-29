@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة cloudconvert للغة APL
 
 مكتبة cloudconvert للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cloudconvert`.
